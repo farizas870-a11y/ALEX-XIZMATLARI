@@ -1,0 +1,561 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="t7yVtAzcERKeDXiuTi8boW7OVy32fA7cppo4g7fs8Ak">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f0f1a">
+<title>ALEX Reklama Xizmati | BEZMO</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0f0f1a;--card:#1a1a2e;--text:#fff;--accent:#00cfff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text)}
+button,a{-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+.hero{min-height:80vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px 15px;background:radial-gradient(ellipse at 20% 20%,#5220a533,transparent 45%),radial-gradient(ellipse at 80% 80%,#00cfff22,transparent 45%)}
+.hero-content{max-width:900px}
+.hero h1{font-size:clamp(30px,6vw,48px);font-weight:800;background:linear-gradient(90deg,#a855f7,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{margin:20px auto;font-size:18px;line-height:1.7}
+.hero .btn{padding:14px 22px;background:linear-gradient(90deg,#7c3aed,#22d3ee);border-radius:40px;text-decoration:none;color:white;font-weight:600;font-size:14px;margin:5px;display:inline-block;border:0}
+.hero .bezmo-btn{background:linear-gradient(90deg,#0066ff,#00d4ff)}
+section{padding:65px 8%}
+h2{text-align:center;font-size:32px;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:rgba(255,255,255,.08);border-radius:20px;padding:24px;border:1px solid #ffffff26;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 15px 40px #0008}
+.card h3{font-size:19px;margin-bottom:12px}
+.price{font-size:20px;font-weight:700;color:#22d3ee}
+.highlight{outline:2px solid #22d3ee}
+.cta{text-align:center;margin-top:18px}
+.cta a,.cta button{padding:12px 17px;background:linear-gradient(90deg,#22d3ee,#a855f7);color:white;text-decoration:none;font-weight:700;border-radius:50px;font-size:13px;margin:5px;display:inline-block;border:0}
+.bezmo-section{background:radial-gradient(ellipse at top right,#0073ff2e,transparent 50%),radial-gradient(ellipse at bottom left,#00d4ff1a,transparent 50%);border-top:1px solid #00b4ff26}
+.bezmo-heading{text-align:center;margin-bottom:40px}
+.bezmo-logo{font-size:48px;font-weight:800;letter-spacing:5px;background:linear-gradient(90deg,#1685ff,#00e5ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.bezmo-subtitle{margin-top:12px;opacity:.7;font-size:14px;line-height:1.7}
+.bezmo-tag{display:inline-block;color:#00cfff;background:#0096ff1f;border:1px solid #00b4ff40;padding:8px 18px;border-radius:30px;font-size:11px;letter-spacing:2px;margin-bottom:20px}
+.bezmo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.bezmo-card{background:linear-gradient(145deg,#111c32,#0c1220);border:1px solid #0096ff33;border-radius:20px;padding:25px;transition:.3s}
+.bezmo-card:hover{transform:translateY(-6px);border-color:#00cfff}
+.bezmo-icon{font-size:35px;margin-bottom:15px}
+.bezmo-card h3{font-size:20px;margin-bottom:12px}
+.bezmo-card p{color:#aabbd2;font-size:13px;line-height:1.7;min-height:40px}
+.bezmo-price{color:#00d9ff;font-size:15px;font-weight:800;margin-top:18px}
+.bezmo-buy,.product-order{width:100%;padding:13px;margin-top:18px;border:0;border-radius:12px;background:linear-gradient(90deg,#006eff,#00cfff);color:#fff;font-size:14px;font-weight:800}
+.bezmo-info{margin-top:35px;padding:25px;text-align:center;background:#0082ff12;border:1px solid #0096ff33;border-radius:18px;color:#b9d8ef;line-height:1.8}
+.product-catalog{display:none;margin-top:50px;padding-top:35px;border-top:1px solid #00cfff33;scroll-margin-top:20px}
+.catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.product-item{background:linear-gradient(145deg,#111c32,#080f1d);border:1px solid #00cfff33;border-radius:18px;padding:22px}
+.product-item h3{margin:12px 0;font-size:19px}
+.product-item p{color:#aabbd2;font-size:13px;line-height:1.7;min-height:45px}
+.product-price{color:#00d9ff;font-weight:800;margin:17px 0}
+.product-order{margin-top:8px}
+.product-pay{width:100%;padding:12px;border:1px solid #00cfff55;border-radius:10px;margin-top:8px;font-weight:700;background:#16283c;color:#8bdfff}
+.back-btn{display:block;max-width:250px;width:100%;margin:30px auto;padding:13px;border:1px solid #00cfff;background:transparent;color:#00cfff;border-radius:30px;font-weight:700}
+footer,.bezmo-footer{text-align:center;padding:25px;opacity:.8}
+.bezmo-footer{border-top:1px solid #0096ff26}
+.bezmo-footer a{color:#00cfff;text-decoration:none}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:9999;align-items:center;justify-content:center;padding:15px;overflow-y:auto}
+.modal-box{width:100%;max-width:480px;background:#111c32;border:1px solid #00cfff66;border-radius:18px;padding:24px;box-shadow:0 0 35px #0077ff33}
+.modal-box h2{font-size:23px;margin-bottom:18px}
+.modal-box p{color:#c2d6e8;line-height:1.7;font-size:14px;margin:12px 0}
+.modal-input{width:100%;padding:13px;border-radius:9px;border:1px solid #34506b;background:#081323;color:white;margin:7px 0;font-size:14px}
+.modal-btn,.secondary-btn{width:100%;padding:13px;border-radius:10px;margin-top:10px;font-weight:800}
+.modal-btn{border:0;background:linear-gradient(90deg,#006eff,#00cfff);color:white}
+.secondary-btn{border:1px solid #00cfff66;background:#16283c;color:#8bdfff}
+.card-number{padding:15px;background:#071323;border:1px dashed #00cfff;border-radius:10px;text-align:center;font-size:19px;font-weight:800;letter-spacing:1px;color:#00d9ff;margin:15px 0}
+.status-box{padding:15px;border-radius:10px;background:#071323;text-align:center;margin:15px 0;line-height:1.7}
+.admin-order{background:#0a1729;border:1px solid #244361;border-radius:12px;padding:16px;margin:12px 0}
+.admin-order h3{color:#00d9ff;margin-bottom:8px}
+.admin-order p{font-size:13px;color:#c2d6e8;margin:5px 0;overflow-wrap:anywhere}
+.admin-actions{display:flex;gap:10px;margin-top:12px}
+.admin-actions button{flex:1;padding:11px;border:0;border-radius:8px;color:white;font-weight:800}
+.yes-btn{background:#087b48}.no-btn{background:#a52a3a}
+.small-note{font-size:12px;color:#9bb1c8;margin-top:10px;line-height:1.6}
+@media(max-width:600px){section{padding:50px 6%}.bezmo-logo{font-size:37px}.catalog-grid{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+ <div class="hero-content">
+  <h1>ALEX REKLAMA XIZMATI</h1>
+  <p>YouTube, Instagram, Telegram va boshqa ijtimoiy tarmoqlar uchun professional reklama 🚀</p>
+  <a href="#prices" class="btn">Narxlarni ko‘rish</a>
+  <a href="https://t.me/neo_aleks" target="_blank" rel="noopener" class="btn">Reklama buyurtma berish</a>
+  <a href="https://t.me/MUKHIDDINOV_sh" target="_blank" rel="noopener" class="btn">Dizayn buyurtma berish</a>
+  <a href="#bezmo" class="btn bezmo-btn">⚡ BEZMO xizmatlari</a>
+ </div>
+</div>
+
+<section id="prices">
+ <h2>Reklama paketlari</h2>
+ <div class="cards">
+  <div class="card"><h3>Telegram oddiy ssilka</h3><div class="price">5.000 so‘m</div><div class="cta"><a href="https://t.me/neo_aleks" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('Telegram oddiy ssilka','5000','ALEX Reklama','https://t.me/neo_aleks')">💳 To‘lash</button></div></div>
+  <div class="card"><h3>Telegram PRO yozuv</h3><div class="price">8.000 so‘m</div><div class="cta"><a href="https://t.me/neo_aleks" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('Telegram PRO yozuv','8000','ALEX Reklama','https://t.me/neo_aleks')">💳 To‘lash</button></div></div>
+  <div class="card"><h3>YouTube soobshestvo</h3><div class="price">12.000 so‘m</div><div class="cta"><a href="https://t.me/neo_aleks" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('YouTube soobshestvo','12000','ALEX Reklama','https://t.me/neo_aleks')">💳 To‘lash</button></div></div>
+  <div class="card highlight"><h3>YouTube video (PRO) 🔥</h3><div class="price">20.000 so‘m</div><div class="cta"><a href="https://t.me/neo_aleks" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('YouTube video PRO','20000','ALEX Reklama','https://t.me/neo_aleks')">💳 To‘lash</button></div></div>
+  <div class="card highlight"><h3>HAMMASI (FULL PRO)</h3><div class="price">38.000 so‘m</div><div class="cta"><a href="https://t.me/neo_aleks" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('HAMMASI FULL PRO','38000','ALEX Reklama','https://t.me/neo_aleks')">💳 To‘lash</button></div></div>
+ </div>
+</section>
+
+<section>
+ <h2>Dizaynerlik xizmatlari</h2>
+ <div class="cards">
+  <div class="card"><h3>Avatar</h3><div class="price">8.000 so‘m</div><div class="cta"><a href="https://t.me/MUKHIDDINOV_sh" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('Avatar','8000','ALEX Dizayn','https://t.me/MUKHIDDINOV_sh')">💳 To‘lash</button></div></div>
+  <div class="card"><h3>Banner</h3><div class="price">12.000 so‘m</div><div class="cta"><a href="https://t.me/MUKHIDDINOV_sh" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('Banner','12000','ALEX Dizayn','https://t.me/MUKHIDDINOV_sh')">💳 To‘lash</button></div></div>
+  <div class="card"><h3>Preview</h3><div class="price">5.000 so‘m</div><div class="cta"><a href="https://t.me/MUKHIDDINOV_sh" target="_blank">Buyurtma berish</a><button onclick="startAlexPayment('Preview','5000','ALEX Dizayn','https://t.me/MUKHIDDINOV_sh')">💳 To‘lash</button></div></div>
+ </div>
+</section>
+
+<section class="bezmo-section" id="bezmo">
+ <div class="bezmo-heading">
+  <span class="bezmo-tag">NEXT LEVEL GAMING</span>
+  <div class="bezmo-logo">BEZMO.</div>
+  <p class="bezmo-subtitle">Gaming va raqamli xizmatlar — barchasi bir platformada.</p>
+ </div>
+ <h2>BEZMO <span style="color:#00cfff">Xizmatlari</span></h2>
+ <div class="bezmo-grid">
+  <div class="bezmo-card"><div class="bezmo-icon">🌐</div><h3>VPN Xizmatlari</h3><p>12 xil VPN xizmatlari katalogi.</p><button class="bezmo-buy" onclick="openCatalog('vpnCatalog')">VPN katalogini ko‘rish →</button></div>
+  <div class="bezmo-card"><div class="bezmo-icon">⚙️</div><h3>CFG Xizmatlari</h3><p>CFG mahsulotlari katalogi.</p><button class="bezmo-buy" onclick="openCatalog('cfgCatalog')">CFG katalogini ko‘rish →</button></div>
+  <div class="bezmo-card"><div class="bezmo-icon">🎮</div><h3>O‘yin akkauntlari</h3><p>3 xil akkaunt takliflari katalogi.</p><button class="bezmo-buy" onclick="openCatalog('accountCatalog')">Akkauntlarni ko‘rish →</button></div>
+  <div class="bezmo-card"><div class="bezmo-icon">🔄</div><h3>VPN Zamena</h3><p>VPN almashtirish xizmatlari.</p><div class="bezmo-price">Narx: admin bilan kelishiladi</div><button class="bezmo-buy" onclick="orderBezmo('VPN Zamena')">Buyurtma berish ↗</button></div>
+  <div class="bezmo-card"><div class="bezmo-icon">💎</div><h3>Boshqa xizmatlar</h3><p>BEZMO platformasidagi boshqa raqamli xizmatlar.</p><div class="bezmo-price">Narx: admin bilan kelishiladi</div><button class="bezmo-buy" onclick="orderBezmo('Boshqa xizmatlar')">Batafsil ↗</button></div>
+ </div>
+ <div class="bezmo-info"><strong>BEZMO GAMING PLATFORM</strong><br>Bizning xizmatlarimiz bilan tanishing va o‘zingizga kerakli mahsulotni tanlang.</div>
+
+ <div id="vpnCatalog" class="product-catalog"><div class="bezmo-heading"><span class="bezmo-tag">BEZMO DIGITAL SERVICES</span><h2>VPN CATALOG</h2><p class="bezmo-subtitle">12 xil VPN xizmatlari</p></div><div class="catalog-grid" id="vpnGrid"></div><button class="back-btn" onclick="closeCatalog()">← Orqaga</button></div>
+ <div id="cfgCatalog" class="product-catalog"><div class="bezmo-heading"><span class="bezmo-tag">BEZMO DIGITAL SERVICES</span><h2>CFG CATALOG</h2></div><div class="catalog-grid" id="cfgGrid"></div><button class="back-btn" onclick="closeCatalog()">← Orqaga</button></div>
+ <div id="accountCatalog" class="product-catalog"><div class="bezmo-heading"><span class="bezmo-tag">BEZMO GAMING STORE</span><h2>GAME ACCOUNTS</h2></div><div class="catalog-grid" id="accountGrid"></div><button class="back-btn" onclick="closeCatalog()">← Orqaga</button></div>
+</section>
+
+<footer>© 2026 ALEX Reklama Xizmati | BEZMO</footer>
+<div class="bezmo-footer">
+ <p>POWERED BY <a href="#bezmo">BEZMO</a> × ALEX REKLAMA</p>
+ <button class="secondary-btn" style="max-width:220px" onclick="openAdminLogin()">Admin panel</button>
+</div>
+
+<!-- UMUMIY TO‘LOV OYNASI -->
+<div class="modal" id="paymentModal">
+ <div class="modal-box">
+  <h2>💳 To‘lov</h2>
+  <p id="paymentProduct"></p>
+  <p>Quyidagi karta raqamiga kerakli summani o‘tkazing:</p>
+  <div class="card-number" id="cardText">9860 1201 5269 6221</div>
+  <button class="modal-btn" onclick="copyCard()">📋 Karta raqamini nusxalash</button>
+  <p>To‘lovdan so‘ng tugmani bosing. Buyurtmangiz adminga tekshirish uchun yuboriladi.</p>
+  <button class="modal-btn" id="paidButton" onclick="submitPayment()">To‘ladim</button>
+  <button class="secondary-btn" onclick="closeModal('paymentModal')">Bekor qilish</button>
+  <p class="small-note">Telegram ochilgach, to‘lov chekini adminga o‘zingiz yuboring.</p>
+ </div>
+</div>
+
+<div class="modal" id="statusModal">
+ <div class="modal-box">
+  <h2>Buyurtma holati</h2>
+  <div class="status-box" id="statusText">Tekshirilmoqda...</div>
+  <p id="statusOrderId" class="small-note"></p>
+  <button class="modal-btn" id="continueButton" style="display:none" onclick="continueHome()">Davom etish</button>
+  <button class="secondary-btn" onclick="closeModal('statusModal')">Yopish</button>
+ </div>
+</div>
+
+<div class="modal" id="adminLoginModal">
+ <div class="modal-box">
+  <h2>🔐 Admin kirish</h2>
+  <input class="modal-input" id="adminEmail" type="email" placeholder="">
+  <input class="modal-input" id="adminPassword" type="password" placeholder="">
+  <button class="modal-btn" onclick="adminLogin()">Kirish</button>
+  <button class="secondary-btn" onclick="closeModal('adminLoginModal')">Yopish</button>
+ </div>
+</div>
+
+<div class="modal" id="adminPanelModal">
+ <div class="modal-box" style="max-width:650px">
+  <h2>⚙️ ALEX × BEZMO Admin Panel</h2>
+  <p>Barcha xizmatlar bo‘yicha buyurtmalar.</p>
+  <div id="adminOrders">Buyurtmalar yuklanmoqda...</div>
+  <button class="secondary-btn" onclick="loadAdminOrders()">🔄 Yangilash</button>
+  <button class="secondary-btn" onclick="adminLogout()">Chiqish</button>
+ </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyCJBx4ti2kbyideb4GNvkIGvMedPieDjD0",
+  authDomain: "bezmo-store-d34c2.firebaseapp.com",
+  projectId: "bezmo-store-d34c2",
+  storageBucket: "bezmo-store-d34c2.firebasestorage.app",
+  messagingSenderId: "558821335586",
+  appId: "1:558821335586:web:f26f907c105e4769bf607b",
+  measurementId: "G-2NL2L934V7"
+};
+
+if (!firebase.apps.length) {
+  firebase.initializeApp(firebaseConfig);
+}
+
+const auth = firebase.auth();
+const db = firebase.firestore();
+
+auth.useDeviceLanguage();
+
+const CARD_NUMBER="9860 1201 5269 6221";
+const BEZMO_ADMIN="https://t.me/bezmooovpn";
+
+const vpnProducts=[
+ {name:"BEZMO VPN 1",description:"VPN 1.",price:"50 000"},
+ {name:"BEZMO VPN 2",description:"VPN 2.",price:"100 000"},
+ {name:"BEZMO VPN 3",description:"VPN 3.",price:"150 000"},
+ {name:"BEZMO VPN 4",description:"VPN 4.",price:"200 000"},
+ {name:"BEZMO VPN 5",description:"VPN 5.",price:"250 000"},
+ {name:"BEZMO VPN 6",description:"VPN 6.",price:"300 000"},
+ {name:"BEZMO VPN 7",description:"VPN 7.",price:"400 000"},
+ {name:"BEZMO VPN 8",description:"VPN 8.",price:"500 000"},
+ {name:"BEZMO VPN 9",description:"VPN 9.",price:"700 000"},
+ {name:"BEZMO VPN 10",description:"VPN 10.",price:"800 000"},
+ {name:"BEZMO VPN 11",description:"VPN 11.",price:"900 000"},
+ {name:"BEZMO VPN 12",description:"VPN 12.",price:"1 000 000"}
+];
+
+const cfgProducts=[
+ {name:"UC VZLOM CFG",description:"CFG mahsuloti. Batafsil ma'lumotni admin bilan aniqlashtiring.",price:"170 000"},
+ {name:"VPN DAN KUCHLI CFG",description:"CFG mahsuloti. Batafsil ma'lumotni admin bilan aniqlashtiring.",price:"210 000"},
+ {name:"DNC SKINHACK",description:"Mahsulot haqida batafsil ma'lumotni admin bilan aniqlashtiring.",price:"160 000"},
+ {name:"LEDNIK CHIT",description:"Mahsulot haqida batafsil ma'lumotni admin bilan aniqlashtiring.",price:"150 000"}
+];
+
+const accountProducts=[
+ {name:"JIRNIY AKKAUNT",description:"Old akkaunt. Batafsil ma'lumotni admin bilan aniqlashtiring.",price:"1.200$"},
+ {name:"DANATERSKKIY AKKAUNT",description:"Akkaunt haqida ma'lumotni admin bilan aniqlashtiring.",price:"990$"},
+ {name:"HAMYONBOP AKKAUNT",description:"Hamyonbop akkaunt taklifi.",price:"1.050.000 SO'M"}
+];
+
+function openModal(id){document.getElementById(id).style.display="flex"}
+function closeModal(id){document.getElementById(id).style.display="none"}
+
+let selectedProduct=null;
+let currentOrderId=null;
+let customerOrderListener=null;
+
+function startAlexPayment(name,price,type,adminUrl){
+ selectedProduct={name,price,type,adminUrl};
+ document.getElementById("paymentProduct").textContent=
+  type+" — "+name+" — "+Number(price).toLocaleString("uz-UZ")+" so‘m";
+ document.getElementById("cardText").textContent=CARD_NUMBER;
+ document.getElementById("paidButton").disabled=false;
+ document.getElementById("paidButton").textContent="To‘ladim";
+ openModal("paymentModal");
+}
+
+function startPayment(type,index){
+ const product=getProducts(type)[index];
+ selectedProduct={
+  name:product.name,
+  price:product.price,
+  type:"BEZMO "+type,
+  adminUrl:BEZMO_ADMIN
+ };
+ document.getElementById("paymentProduct").textContent=
+  "BEZMO "+type+" — "+product.name+" — "+product.price;
+ document.getElementById("cardText").textContent=CARD_NUMBER;
+ document.getElementById("paidButton").disabled=false;
+ document.getElementById("paidButton").textContent="To‘ladim";
+ openModal("paymentModal");
+}
+
+async function copyCard(){
+ try{
+  await navigator.clipboard.writeText(CARD_NUMBER);
+  alert("Karta raqami nusxalandi!");
+ }catch(e){
+  alert("Karta raqami: "+CARD_NUMBER);
+ }
+}
+
+function getProducts(type){
+ if(type==="VPN")return vpnProducts;
+ if(type==="CFG")return cfgProducts;
+ return accountProducts;
+}
+
+function renderCatalog(products,gridId,type){
+ const grid=document.getElementById(gridId);
+ grid.innerHTML=products.map((item,index)=>`
+  <div class="product-item">
+   <div class="bezmo-icon">🎮</div>
+   <h3>${escapeHTML(item.name)}</h3>
+   <p>${escapeHTML(item.description)}</p>
+   <div class="product-price">${escapeHTML(item.price)}</div>
+   <button class="product-order" onclick="orderProduct('${type}',${index})">Olish ↗</button>
+   <button class="product-pay" onclick="startPayment('${type}',${index})">💳 To‘lash</button>
+  </div>
+ `).join("");
+}
+
+function openCatalog(id){
+ ["vpnCatalog","cfgCatalog","accountCatalog"].forEach(c=>document.getElementById(c).style.display="none");
+ if(id==="vpnCatalog")renderCatalog(vpnProducts,"vpnGrid","VPN");
+ if(id==="cfgCatalog")renderCatalog(cfgProducts,"cfgGrid","CFG");
+ if(id==="accountCatalog")renderCatalog(accountProducts,"accountGrid","Akkaunt");
+ document.getElementById(id).style.display="block";
+ setTimeout(()=>document.getElementById(id).scrollIntoView({behavior:"smooth"}),50);
+}
+
+function closeCatalog(){
+ document.querySelectorAll(".product-catalog").forEach(c=>c.style.display="none");
+ document.getElementById("bezmo").scrollIntoView({behavior:"smooth"});
+}
+
+function orderProduct(type,index){
+ const product=getProducts(type)[index];
+ const message=`Assalomu alaykum! BEZMO ${type} buyurtma bermoqchiman. Mahsulot: ${product.name}. Narxi: ${product.price}`;
+ window.open(BEZMO_ADMIN+"?text="+encodeURIComponent(message),"_blank");
+}
+
+function orderBezmo(service){
+ const message="Assalomu alaykum! BEZMO "+service+" xizmati haqida ma'lumot olmoqchiman.";
+ window.open(BEZMO_ADMIN+"?text="+encodeURIComponent(message),"_blank");
+}
+
+async function submitPayment(){
+ if(!selectedProduct)return;
+
+ const button=document.getElementById("paidButton");
+ button.disabled=true;
+ button.textContent="Buyurtma yuborilmoqda...";
+
+ const telegramTab=window.open("about:blank","_blank");
+
+ try{
+  let user=auth.currentUser;
+  if(!user){
+   const credential=await auth.signInAnonymously();
+   user=credential.user;
+  }
+
+  const order={
+   userId:user.uid,
+   productType:selectedProduct.type,
+   productName:selectedProduct.name,
+   price:String(selectedProduct.price),
+   status:"pending",
+   createdAt:firebase.firestore.FieldValue.serverTimestamp()
+  };
+
+  const docRef=await db.collection("orders").add(order);
+  currentOrderId=docRef.id;
+  localStorage.setItem("bezmoCurrentOrder",docRef.id);
+
+  const message=
+   "Assalomu alaykum! Saytdan buyurtma berdim.\n"+
+   "Xizmat: "+selectedProduct.type+"\n"+
+   "Mahsulot: "+selectedProduct.name+"\n"+
+   "Narxi: "+selectedProduct.price+"\n"+
+   "Buyurtma ID: "+docRef.id+"\n"+
+   "To‘lov chekini yuboraman.";
+
+  closeModal("paymentModal");
+  openStatus(docRef.id);
+
+  const telegramUrl=selectedProduct.adminUrl+"?text="+encodeURIComponent(message);
+  if(telegramTab)telegramTab.location.href=telegramUrl;
+  else window.open(telegramUrl,"_blank");
+
+ }catch(error){
+  console.error(error);
+  if(telegramTab)telegramTab.close();
+  alert("Buyurtmani saqlashda xatolik: "+error.message);
+  button.disabled=false;
+  button.textContent="To‘ladim";
+ }
+}
+
+function openStatus(orderId){
+ currentOrderId=orderId;
+ document.getElementById("statusText").textContent="⏳ Chek tekshirilmoqda...";
+ document.getElementById("statusOrderId").textContent="Buyurtma ID: "+orderId;
+ document.getElementById("continueButton").style.display="none";
+ openModal("statusModal");
+
+ if(customerOrderListener)customerOrderListener();
+
+ customerOrderListener=db.collection("orders").doc(orderId).onSnapshot(doc=>{
+  if(!doc.exists){
+   document.getElementById("statusText").textContent="Buyurtma topilmadi.";
+   return;
+  }
+  const data=doc.data();
+  if(!auth.currentUser||data.userId!==auth.currentUser.uid){
+   document.getElementById("statusText").textContent="Bu buyurtmaga kirish huquqi yo‘q.";
+   return;
+  }
+  const status=document.getElementById("statusText");
+  const next=document.getElementById("continueButton");
+
+  if(data.status==="pending"){
+   status.textContent="⏳ Chek tekshirilmoqda. Admin javobini kuting.";
+   next.style.display="none";
+  }else if(data.status==="paid"){
+   status.textContent="✅ To‘lov admin tomonidan tasdiqlandi!";
+   next.style.display="block";
+  }else if(data.status==="not_received"){
+   status.textContent="❌ To‘lov kelmadi. Admin bilan bog‘laning.";
+   next.style.display="block";
+  }
+ },error=>{
+  console.error(error);
+  document.getElementById("statusText").textContent="Holatni tekshirishda xatolik: "+error.message;
+ });
+}
+
+function continueHome(){
+ if(customerOrderListener){customerOrderListener();customerOrderListener=null}
+ localStorage.removeItem("bezmoCurrentOrder");
+ closeModal("statusModal");
+}
+
+function openAdminLogin(){openModal("adminLoginModal")}
+
+async function adminLogin(){
+ const email=document.getElementById("adminEmail").value.trim();
+ const password=document.getElementById("adminPassword").value;
+ if(!email||!password){alert("Email va parolni kiriting.");return}
+
+ try{
+  const credential=await auth.signInWithEmailAndPassword(email,password);
+  const uid=credential.user.uid;
+  const adminDoc=await db.collection("admins").doc(uid).get();
+
+  if(!adminDoc.exists||adminDoc.data().role!=="admin"){
+   await auth.signOut();
+   alert("Sizda admin huquqi mavjud emas. Firestore admins hujjatini tekshiring.");
+   return;
+  }
+
+  closeModal("adminLoginModal");
+  openModal("adminPanelModal");
+  await loadAdminOrders();
+
+ }catch(error){
+  console.error(error);
+  alert("Kirishda xatolik: "+error.code+" — "+error.message);
+ }
+}
+
+async function checkAdmin(){
+ const user=auth.currentUser;
+ if(!user||user.isAnonymous)return false;
+ const doc=await db.collection("admins").doc(user.uid).get();
+ return doc.exists&&doc.data().role==="admin";
+}
+
+async function loadAdminOrders(){
+ const container=document.getElementById("adminOrders");
+ container.innerHTML="Buyurtmalar yuklanmoqda...";
+
+ try{
+  if(!(await checkAdmin())){
+   container.innerHTML="Admin huquqi topilmadi.";
+   return;
+  }
+
+  const snapshot=await db.collection("orders").get();
+  if(snapshot.empty){
+   container.innerHTML="Hozircha buyurtmalar yo‘q.";
+   return;
+  }
+
+  const orders=[];
+  snapshot.forEach(doc=>orders.push({id:doc.id,...doc.data()}));
+  orders.sort((a,b)=>(b.createdAt?.toMillis?.()||0)-(a.createdAt?.toMillis?.()||0));
+
+  container.innerHTML=orders.map(order=>{
+   let label="⏳ Kutilmoqda";
+   if(order.status==="paid")label="✅ To‘langan";
+   if(order.status==="not_received")label="❌ To‘lov kelmagan";
+
+   const date=order.createdAt?.toDate?order.createdAt.toDate().toLocaleString("uz-UZ"):"Yangi buyurtma";
+
+   return `
+    <div class="admin-order">
+     <h3>${escapeHTML(order.productName||"Mahsulot")}</h3>
+     <p><b>Xizmat:</b> ${escapeHTML(order.productType||"")}</p>
+     <p><b>Narxi:</b> ${escapeHTML(order.price||"")}</p>
+     <p><b>Buyurtma ID:</b> ${escapeHTML(order.id)}</p>
+     <p><b>Mijoz ID:</b> ${escapeHTML(order.userId||"")}</p>
+     <p><b>Sana:</b> ${escapeHTML(date)}</p>
+     <p><b>Holat:</b> ${label}</p>
+     ${order.status==="pending"?`
+      <div class="admin-actions">
+       <button class="yes-btn" onclick="setOrderStatus('${order.id}','paid')">Tasdiqlash</button>
+       <button class="no-btn" onclick="setOrderStatus('${order.id}','not_received')">Rad etish</button>
+      </div>`:""}
+    </div>`;
+  }).join("");
+
+ }catch(error){
+  console.error(error);
+  container.innerHTML="Buyurtmalarni olishda xatolik: "+escapeHTML(error.message);
+ }
+}
+
+function escapeHTML(value){
+ return String(value).replace(/[&<>"']/g,char=>({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+ })[char]);
+}
+
+async function setOrderStatus(orderId,status){
+ if(status!=="paid"&&status!=="not_received")return;
+
+ try{
+  if(!(await checkAdmin())){alert("Admin huquqi tasdiqlanmadi.");return}
+  await db.collection("orders").doc(orderId).update({status});
+  alert("Buyurtma holati yangilandi.");
+  await loadAdminOrders();
+ }catch(error){
+  console.error(error);
+  alert("Holatni o‘zgartirib bo‘lmadi: "+error.message);
+ }
+}
+
+async function adminLogout(){
+ try{
+  if(customerOrderListener){customerOrderListener();customerOrderListener=null}
+  await auth.signOut();
+  closeModal("adminPanelModal");
+  alert("Admin hisobidan chiqildi.");
+ }catch(error){
+  alert("Chiqishda xatolik: "+error.message);
+ }
+}
+
+auth.onAuthStateChanged(async user=>{
+ if(!user||user.isAnonymous)return;
+
+ const savedOrder=localStorage.getItem("bezmoCurrentOrder");
+ if(!savedOrder)return;
+
+ try{
+  const adminDoc=await db.collection("admins").doc(user.uid).get();
+  if(!adminDoc.exists)openStatus(savedOrder);
+ }catch(error){
+  console.log("Buyurtma holatini tiklash:",error);
+ }
+});
+</script>
+</body>
+</html>
